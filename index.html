@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="sleep">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050914" />
+  <title>Lumi &amp; Kai — Cyber-Zen Breathwork Sanctuary &amp; 7-Day Reset Vault</title>
+  <meta
+    name="description"
+    content="Breathe with Lumi & Kai. Live interactive 4-7-8 Deep Sleep, Navy SEAL Box Breathing, Stanford Physiological Sigh & Morning Sunrise pacer with 432Hz/528Hz audio, plus the Ad-Free 7-Day Reset Kit."
+  />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lumi & Kai — Cyber-Zen Breathwork Sanctuary" />
+  <meta
+    property="og:description"
+    content="Interactive Cyber-Zen Breathwork Pacer (432Hz / 528Hz) + Ad-Free 7-Day Nervous System Reset Kit, Spotify Sleep Sanctuary & Curated Sleep Gear."
+  />
+  <meta property="og:image" content="./img/gumroad_reset_kit_cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/jpeg" href="./img/lumi_avatar.jpg" />
+  <link rel="apple-touch-icon" href="./img/lumi_avatar.jpg" />
+
+  <!-- Optional modern fonts (gracefully falls back to crisp system fonts offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Ambient Cross-Fading Cyber-Zen Backdrops -->
+  <div class="ambient-stage" aria-hidden="true">
+    <div class="backdrop backdrop-night"></div>
+    <div class="backdrop backdrop-sunrise"></div>
+    <div class="backdrop-vignette"></div>
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+  </div>
+
+  <!-- Sticky Top Sanctuary Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand-pill" aria-label="Lumi & Kai Home">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span class="brand-pill-text" data-i18n="topbar.status">SANCTUARY LIVE</span>
+      </a>
+
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="sanctuary-shell">
+    <!-- ==================== 1. HERO SECTION ==================== -->
+    <section class="hero glass-card" aria-label="Lumi & Kai Introduction">
+      <div class="hero-avatar-wrap">
+        <div class="avatar-halo" aria-hidden="true"></div>
+        <img
+          src="./img/lumi_avatar.jpg"
+          alt="Lumi the glowing Cyber-Zen fox spirit"
+          class="hero-avatar"
+          width="116"
+          height="116"
+        />
+        <span class="avatar-badge" aria-hidden="true">432 Hz</span>
+      </div>
+
+      <p class="hero-handle">@lumiandthekai</p>
+      <h1 class="hero-title">Lumi &amp; Kai</h1>
+      <p class="hero-subtitle" data-i18n="hero.subtitle">
+        Cyber-Zen Breathwork &amp; Deep Sleep Sanctuary — Science-backed nervous system resets wrapped in cozy rain &amp; healing frequencies.
+      </p>
+
+      <div class="hero-cta-row">
+        <a
+          id="youtubeSubscribeBtn"
+          href="https://www.youtube.com/@lumiandthekai?sub_confirmation=1"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-youtube"
+        >
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>
+          <span data-i18n="hero.subscribe">Subscribe on YouTube</span>
+        </a>
+
+        <a href="#reset-kit" class="btn btn-secondary">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3l2.6 5.27L20.4 9.1l-4.2 4.09.99 5.79L12 16.25l-5.19 2.73.99-5.79L3.6 9.1l5.8-.83L12 3z" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span data-i18n="hero.vaultCta">Get the $9 Reset Kit</span>
+        </a>
+      </div>
+
+      <div class="hero-pills" aria-label="Sanctuary Highlights">
+        <span class="micro-pill" data-i18n="hero.pill1">🌙 4-7-8 Deep Sleep</span>
+        <span class="micro-pill" data-i18n="hero.pill2">⚡ ADHD Box Focus</span>
+        <span class="micro-pill" data-i18n="hero.pill3">🎧 432 Hz / 528 Hz Synth</span>
+      </div>
+    </section>
+
+    <!-- ==================== 1B. 30-SECOND NERVOUS SYSTEM CHECK ==================== -->
+    <section id="checkin" class="checkin-section glass-card" aria-labelledby="checkinHeading">
+      <div class="section-header checkin-header">
+        <div>
+          <span class="eyebrow eyebrow-emerald" data-i18n="checkin.eyebrow">30-SECOND NERVOUS SYSTEM CHECK</span>
+          <h2 id="checkinHeading" class="section-title" data-i18n="checkin.title">How Does Your Mind Feel Right Now?</h2>
+        </div>
+      </div>
+
+      <div class="checkin-moods" role="group" aria-label="Select your current state">
+        <button type="button" class="mood-btn is-active" data-mood="sleep" aria-pressed="true" data-i18n="checkin.mood.sleep">🌙 3 AM / Can't Sleep</button>
+        <button type="button" class="mood-btn" data-mood="adhd" aria-pressed="false" data-i18n="checkin.mood.adhd">⚡ ADHD / Overstimulated</button>
+        <button type="button" class="mood-btn" data-mood="anxiety" aria-pressed="false" data-i18n="checkin.mood.anxiety">💜 Tight Chest / Anxiety</button>
+        <button type="button" class="mood-btn" data-mood="morning" aria-pressed="false" data-i18n="checkin.mood.morning">☀️ Tired / Morning Reset</button>
+      </div>
+
+      <div id="checkinResult" class="checkin-result" aria-live="polite">
+        <div class="checkin-rx-copy">
+          <span id="checkinRxBadge" class="rx-badge"></span>
+          <h3 id="checkinRxTitle" class="rx-title"></h3>
+          <p id="checkinRxDesc" class="rx-desc"></p>
+        </div>
+        <div class="checkin-rx-actions">
+          <button type="button" id="checkinStartPacerBtn" class="btn btn-primary btn-glow" data-i18n="checkin.startBtn">
+            Start Recommended Breath Now
+          </button>
+          <a id="checkinYoutubeLink" href="https://youtu.be/lvd3Oa1x6Kw" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-i18n="checkin.ytBtn">
+            Watch Guided Video ↗
+          </a>
+          <a id="checkinGearLink" href="#gear" class="btn gear-cta" data-i18n="checkin.gearBtn">
+            Recommended Gear (*Affiliate) ↗
+          </a>
+          <a href="#reset-kit" class="text-link checkin-kit-link" data-i18n="checkin.kitLink">
+            Or take it ad-free offline ($9 Reset Kit) →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. LIVE INTERACTIVE BREATHWORK PACER ==================== -->
+    <section id="pacer" class="pacer-section glass-card" aria-labelledby="pacerHeading">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow" data-i18n="pacer.eyebrow">LIVE INTERACTIVE SANCTUARY</span>
+          <h2 id="pacerHeading" class="section-title" data-i18n="pacer.title">Breathe With Lumi Now</h2>
+        </div>
+        <div class="session-stats" aria-live="off">
+          <span class="stat-chip">
+            <span data-i18n="pacer.cycles">Cycles</span>: <strong id="cycleCount">0</strong>
+          </span>
+          <span class="stat-chip mono" id="sessionTimer">00:00</span>
+        </div>
+      </div>
+
+      <!-- Protocol Switcher Tabs -->
+      <div class="protocol-tabs" role="tablist" aria-label="Breathwork Protocols">
+        <button
+          type="button"
+          class="protocol-tab is-active"
+          role="tab"
+          aria-selected="true"
+          data-protocol="sleep"
+        >
+          <span class="tab-code">4-7-8</span>
+          <span class="tab-label" data-i18n="protocols.sleep.short">Deep Sleep</span>
+        </button>
+
+        <button
+          type="button"
+          class="protocol-tab"
+          role="tab"
+          aria-selected="false"
+          data-protocol="box"
+        >
+          <span class="tab-code">4-4-4-4</span>
+          <span class="tab-label" data-i18n="protocols.box.short">SEAL Box</span>
+        </button>
+
+        <button
+          type="button"
+          class="protocol-tab"
+          role="tab"
+          aria-selected="false"
+          data-protocol="sigh"
+        >
+          <span class="tab-code">12s Sigh</span>
+          <span class="tab-label" data-i18n="protocols.sigh.short">Panic Relief</span>
+        </button>
+
+        <button
+          type="button"
+          class="protocol-tab"
+          role="tab"
+          aria-selected="false"
+          data-protocol="sunrise"
+        >
+          <span class="tab-code">4-2-6-2</span>
+          <span class="tab-label" data-i18n="protocols.sunrise.short">Sunrise</span>
+        </button>
+      </div>
+
+      <p id="protocolDescription" class="protocol-desc">
+        Activates your vagus nerve &amp; lowers heart rate for effortless deep sleep.
+      </p>
+
+      <!-- Bioluminescent Animated Ring / Box Visual -->
+      <div class="pacer-stage" id="pacerStage" data-mode="ring" data-phase="idle">
+        <div class="pacer-aura" id="pacerAura" aria-hidden="true"></div>
+        <div class="pacer-orb" id="pacerOrb" aria-hidden="true"></div>
+
+        <!-- Circular Ring SVG (4-7-8, Physiological Sigh, 4-2-6-2 Sunrise) -->
+        <svg class="pacer-svg pacer-svg-ring" viewBox="0 0 260 260" aria-hidden="true">
+          <defs>
+            <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="var(--accent)" />
+              <stop offset="100%" stop-color="var(--accent-secondary)" />
+            </linearGradient>
+            <filter id="ringGlow" x="-25%" y="-25%" width="150%" height="150%">
+              <feGaussianBlur stdDeviation="4.5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <circle class="track-shape" cx="130" cy="130" r="108" />
+          <circle
+            id="ringProgress"
+            class="progress-shape"
+            cx="130"
+            cy="130"
+            r="108"
+            stroke="url(#ringGrad)"
+            filter="url(#ringGlow)"
+          />
+          <circle id="ringSpark" class="spark-dot" cx="130" cy="22" r="5.5" />
+        </svg>
+
+        <!-- Rounded Box SVG (4-4-4-4 Navy SEAL Box Breathing) -->
+        <svg class="pacer-svg pacer-svg-box" viewBox="0 0 260 260" aria-hidden="true">
+          <defs>
+            <linearGradient id="boxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="var(--accent)" />
+              <stop offset="100%" stop-color="var(--accent-secondary)" />
+            </linearGradient>
+          </defs>
+          <rect
+            class="track-shape"
+            x="30"
+            y="30"
+            width="200"
+            height="200"
+            rx="34"
+            ry="34"
+          />
+          <rect
+            id="boxProgress"
+            class="progress-shape"
+            x="30"
+            y="30"
+            width="200"
+            height="200"
+            rx="34"
+            ry="34"
+            stroke="url(#boxGrad)"
+          />
+          <circle id="boxSpark" class="spark-dot" cx="30" cy="30" r="6" />
+        </svg>
+
+        <!-- Live Countdown Readout -->
+        <div class="pacer-readout" aria-live="polite">
+          <span id="phaseLabel" class="phase-label" data-i18n="pacer.ready">READY</span>
+          <span id="phaseCountdown" class="phase-countdown mono">4.0</span>
+          <span id="phaseSub" class="phase-sub" data-i18n="pacer.tapStart">Press Start to begin</span>
+        </div>
+      </div>
+
+      <!-- Phase Sequence Indicator Pills -->
+      <div id="phaseSteps" class="phase-steps" aria-label="Breath cycle breakdown"></div>
+
+      <!-- Pacer Controls + Web Audio 432Hz/528Hz Synth -->
+      <div class="pacer-controls">
+        <div class="controls-primary">
+          <button type="button" id="pacerToggleBtn" class="btn btn-primary btn-glow">
+            <svg id="playIcon" class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M8 5.14v14l11-7-11-7z"/>
+            </svg>
+            <svg id="pauseIcon" class="btn-icon is-hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M6 5h4v14H6V5zm8 0h4v14h-4V5z"/>
+            </svg>
+            <span id="pacerToggleText" data-i18n="pacer.start">Start Breathing</span>
+          </button>
+
+          <button type="button" id="pacerResetBtn" class="btn btn-ghost" aria-label="Reset session">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M3 3v5h5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span data-i18n="pacer.reset">Reset</span>
+          </button>
+        </div>
+
+        <!-- Real Web Audio API Sound Synth Console -->
+        <div class="audio-console">
+          <button
+            type="button"
+            id="audioToggleBtn"
+            class="audio-toggle-btn"
+            aria-pressed="false"
+          >
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M11 5L6 9H2v6h4l5 4V5z" stroke-linecap="round" stroke-linejoin="round"/>
+              <path id="soundWaves" d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span id="audioToggleLabel" data-i18n="audio.off">Sound: Off</span>
+          </button>
+
+          <div class="freq-switch" role="group" aria-label="Healing Frequency Selection">
+            <button type="button" class="freq-btn is-active" data-freq="432" aria-pressed="true">432 Hz</button>
+            <button type="button" class="freq-btn" data-freq="528" aria-pressed="false">528 Hz</button>
+          </div>
+
+          <label class="volume-wrap" aria-label="Audio Volume">
+            <span class="sr-only" data-i18n="audio.volume">Volume</span>
+            <input
+              type="range"
+              id="audioVolume"
+              min="0"
+              max="100"
+              value="42"
+              class="volume-slider"
+            />
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. FEATURED GUMROAD SHOP CARD ($9 RESET KIT) ==================== -->
+    <section id="reset-kit" class="shop-card glass-card featured-card" aria-labelledby="shopHeading">
+      <div class="featured-ribbon">
+        <span class="ribbon-badge" data-i18n="shop.ribbon">★ MOST POPULAR · INSTANT DOWNLOAD</span>
+        <span class="price-pill">
+          <s id="shopComparePrice">$19</s>
+          <strong id="shopPrice">$9</strong>
+        </span>
+      </div>
+
+      <div class="shop-grid">
+        <div class="shop-media">
+          <img
+            src="./img/gumroad_reset_kit_cover.jpg"
+            alt="Lumi & Kai 7-Day Cyber-Zen Nervous System Reset Kit Cover"
+            class="shop-cover"
+            loading="lazy"
+          />
+          <span class="cover-chip" data-i18n="shop.coverChip">100% Ad-Free · Offline ZIP</span>
+        </div>
+
+        <div class="shop-content">
+          <span class="eyebrow eyebrow-emerald" data-i18n="shop.eyebrow">LUMI &amp; KAI SANCTUARY VAULT</span>
+          <h2 id="shopHeading" class="shop-title" data-i18n="shop.title">
+            The 7-Day Cyber-Zen Reset Kit
+          </h2>
+          <p class="shop-desc" data-i18n="shop.desc">
+            Take Lumi &amp; Kai completely offline — zero mid-roll ads waking you up. Built for deep sleep, flights, ADHD focus blocks &amp; instant anxiety relief.
+          </p>
+
+          <ul class="benefit-list">
+            <li>
+              <span class="check-icon" aria-hidden="true">✓</span>
+              <span data-i18n="shop.b1"><strong>4 Studio-Mastered 320kbps MP3s</strong> (4-7-8 Sleep, Box Focus, Sigh &amp; Sunrise)</span>
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">✓</span>
+              <span data-i18n="shop.b2"><strong>6-Page Printable PDF Workbook</strong> (Vagus Nerve Guide + 7-Day Habit Tracker)</span>
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">✓</span>
+              <span data-i18n="shop.b3"><strong>4 Ultra-HD 4K Wallpapers</strong> (Desktop 3840×2160 + Mobile Lockscreens)</span>
+            </li>
+          </ul>
+
+          <a
+            id="gumroadBuyBtn"
+            href="#reset-kit"
+            class="btn btn-shop btn-glow"
+            data-funnel-link="gumroad"
+          >
+            <span data-i18n="shop.cta">Download the 7-Day Reset Kit — $9</span>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+
+          <p class="trust-note" data-i18n="shop.trust">
+            ⚡ Instant digital delivery via Gumroad · Works on iPhone, Android, Mac &amp; PC
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. LIVE YOUTUBE SESSIONS ==================== -->
+    <section class="youtube-section glass-card" aria-labelledby="ytHeading">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow" data-i18n="youtube.eyebrow">WATCH FREE ON YOUTUBE</span>
+          <h2 id="ytHeading" class="section-title" data-i18n="youtube.title">Guided Cyber-Zen Sessions</h2>
+        </div>
+        <a
+          id="youtubeAllLink"
+          href="https://www.youtube.com/@lumiandthekai?sub_confirmation=1"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-link"
+          data-i18n="youtube.all"
+        >
+          View Channel →
+        </a>
+      </div>
+
+      <div id="youtubeVideoGrid" class="video-grid"></div>
+    </section>
+
+    <!-- ==================== 5. SPOTIFY / SLEEP SANCTUARY CARD ==================== -->
+    <section class="spotify-card glass-card" aria-labelledby="spotifyHeading">
+      <div class="spotify-inner">
+        <div class="spotify-badge-col">
+          <div class="spotify-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="spotify-copy">
+          <span class="eyebrow eyebrow-spotify" data-i18n="spotify.eyebrow">SCREEN-OFF AUDIO SANCTUARY</span>
+          <h2 id="spotifyHeading" class="section-title-sm" data-i18n="spotify.title">
+            Listen While You Sleep on Spotify
+          </h2>
+          <p class="spotify-desc" data-i18n="spotify.desc">
+            Stream our 1-Hour 432 Hz Deep Sleep Master &amp; guided breathwork episodes with your phone screen locked — set your sleep timer and drift off.
+          </p>
+        </div>
+
+        <div class="spotify-actions">
+          <a
+            id="spotifyShowBtn"
+            href="#spotify"
+            class="btn btn-spotify"
+            data-funnel-link="spotify"
+          >
+            <span data-i18n="spotify.cta">Open Spotify Show</span>
+          </a>
+          <a
+            id="applePodcastsBtn"
+            href="#apple-podcasts"
+            class="btn btn-ghost is-hidden"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="spotify.appleCta"
+          >
+            Apple Podcasts
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. RECOMMENDED SLEEP & FOCUS GEAR SHELF ==================== -->
+    <section id="gear" class="gear-section glass-card" aria-labelledby="gearHeading">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow eyebrow-amber" data-i18n="gear.eyebrow">CURATED SANCTUARY ESSENTIALS</span>
+          <h2 id="gearHeading" class="section-title" data-i18n="gear.title">Recommended Sleep &amp; Focus Gear</h2>
+        </div>
+      </div>
+      <p class="gear-intro" data-i18n="gear.intro">
+        Upgrade your physical sanctuary for deeper melatonin production and crystal-clear binaural audio.
+      </p>
+
+      <div id="gearGrid" class="gear-grid"></div>
+
+      <p class="affiliate-disclosure" data-i18n="gear.disclosure">
+        Affiliate Disclosure: Some links above are Amazon Associate links. As an Amazon Associate, Lumi &amp; Kai earns a small commission from qualifying purchases at no extra cost to you.
+      </p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p class="footer-brand">Lumi &amp; Kai · Cyber-Zen Sanctuary</p>
+    <p class="footer-tagline" data-i18n="footer.tagline">
+      Breathe deep. Quiet the static. Sleep softly.
+    </p>
+    <div class="footer-links">
+      <a href="#pacer" data-i18n="footer.pacer">Breath Pacer</a>
+      <span aria-hidden="true">·</span>
+      <a href="#reset-kit" data-i18n="footer.kit">7-Day Reset Kit</a>
+      <span aria-hidden="true">·</span>
+      <a href="#gear" data-i18n="footer.gear">Sleep Gear</a>
+    </div>
+  </footer>
+
+  <!-- Graceful Modal for Unconfigured Links (so visitors never hit a dead # link) -->
+  <div id="linkModal" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card glass-card">
+      <button type="button" id="modalCloseBtn" class="modal-close" aria-label="Close dialog">×</button>
+      <span class="eyebrow" id="modalEyebrow">SANCTUARY VAULT</span>
+      <h3 id="modalTitle" class="modal-title">Link Ready to Activate</h3>
+      <p id="modalBody" class="modal-body"></p>
+      <div class="modal-actions">
+        <a
+          id="modalFallbackBtn"
+          href="https://www.youtube.com/@lumiandthekai?sub_confirmation=1"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+          data-i18n="modal.fallbackCta"
+        >
+          Visit Lumi &amp; Kai on YouTube
+        </a>
+        <button type="button" id="modalDismissBtn" class="btn btn-ghost" data-i18n="modal.close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (Zero build step — works directly via file:// or Netlify/Cloudflare) -->
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
