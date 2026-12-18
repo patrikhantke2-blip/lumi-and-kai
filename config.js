@@ -137,34 +137,6 @@ window.LUMI_KAI_CONFIG = {
       descDe: "Sanfter Tiefendruck beruhigt das Nervensystem spürbar für tieferes Entspannen & ruhiges Durchschlafen.",
       ctaEn: "View on Amazon",
       ctaDe: "Auf Amazon ansehen"
-    },
-    {
-      id: "shakti-mat",
-      // Beispiel / Example: "https://amzn.to/YOUR_SHAKTIMAT_LINK"
-      url: "",
-      icon: "mat",
-      badgeEn: "Evening Tension Reset",
-      badgeDe: "Abend-Reset",
-      titleEn: "ShaktiMat Original Acupressure Mat",
-      titleDe: "ShaktiMat Original Akupressurmatte",
-      descEn: "Organic fair-trade cotton mat melts away neck & back tension in 15 minutes before your bedtime breathwork.",
-      descDe: "Fair-Trade Bio-Baumwolle löst Nacken- & Rückenverspannung in 15 Min ideal vor der 4-7-8 Atemübung.",
-      ctaEn: "View on Amazon",
-      ctaDe: "Auf Amazon ansehen"
-    },
-    {
-      id: "breath-book",
-      // Beispiel / Example: "https://amzn.to/YOUR_JAMES_NESTOR_BREATH_LINK"
-      url: "",
-      icon: "book",
-      badgeEn: "Science Bestseller",
-      badgeDe: "Wissens-Bestseller",
-      titleEn: "Breath by James Nestor (Book / Audible)",
-      titleDe: "James Nestor: Breath – Atem (Buch)",
-      descEn: "The essential science behind nasal breathing, CO2 tolerance, and why slow 5.5s rhythm transforms health.",
-      descDe: "Das Grundlagenbuch über Nasenatmung, Vagusnerv & warum langsames Atmen Stress und Schlaf verändert.",
-      ctaEn: "View on Amazon",
-      ctaDe: "Auf Amazon ansehen"
     }
   ]
 };

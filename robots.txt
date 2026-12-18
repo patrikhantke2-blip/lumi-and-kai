@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://patrikhantke2-blip.github.io/lumi-and-kai/sitemap.xml
