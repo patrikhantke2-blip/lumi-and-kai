@@ -1509,3 +1509,304 @@ html[data-theme="sunrise"] .backdrop-sunrise {
   margin-left: auto;
   font-size: 0.84rem;
 }
+
+/* ==================== 2B. SESSION SLEEP TIMER ==================== */
+.sleep-timer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--radius-lg);
+  background: rgba(5, 11, 22, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sleep-timer-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sleep-timer-icon {
+  width: 16px;
+  height: 16px;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.sleep-timer-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.sleep-timer-countdown {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 54px;
+  padding: 2px 9px;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: rgba(var(--accent-rgb), 0.14);
+  border: 1px solid rgba(var(--accent-rgb), 0.36);
+  color: var(--accent);
+  transition: all 220ms ease;
+}
+
+.sleep-timer-countdown.is-infinite {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.1);
+  color: var(--text-muted);
+}
+
+.sleep-timer-countdown.is-active {
+  box-shadow: 0 0 14px rgba(var(--accent-rgb), 0.28);
+  color: #ffffff;
+}
+
+.sleep-timer-countdown.is-complete {
+  background: rgba(52, 211, 153, 0.18);
+  border-color: rgba(52, 211, 153, 0.45);
+  color: #6ee7b7;
+}
+
+.sleep-timer-options {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.timer-btn {
+  border: 0;
+  background: transparent;
+  padding: 5px 10px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  transition: all 200ms ease;
+}
+
+.timer-btn:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.timer-btn.is-active {
+  background: rgba(var(--accent-rgb), 0.22);
+  color: var(--accent);
+  box-shadow: 0 0 12px rgba(var(--accent-rgb), 0.2);
+}
+
+/* ==================== 2C. 1-CLICK ORGANIC SHARE BAR ==================== */
+.share-bar {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.share-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.share-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  transition: transform 180ms ease, background 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.share-btn:hover {
+  transform: translateY(-1px);
+}
+
+.share-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.share-btn-wa:hover {
+  background: rgba(37, 211, 102, 0.18);
+  border-color: rgba(37, 211, 102, 0.5);
+  color: #6ef09f;
+}
+
+.share-btn-x:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.share-btn-copy:hover {
+  background: rgba(var(--accent-rgb), 0.16);
+  border-color: rgba(var(--accent-rgb), 0.45);
+  color: var(--accent);
+}
+
+.share-btn-copy.is-copied {
+  background: rgba(52, 211, 153, 0.2);
+  border-color: rgba(52, 211, 153, 0.55);
+  color: #6ee7b7;
+}
+
+.share-toast {
+  flex-basis: 100%;
+  min-height: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #6ee7b7;
+  text-align: right;
+  opacity: 0;
+  transform: translateY(-3px);
+  transition: opacity 220ms ease, transform 220ms ease;
+  pointer-events: none;
+}
+
+.share-toast.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 560px) {
+  .share-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .share-label {
+    text-align: center;
+  }
+  .share-actions {
+    justify-content: center;
+  }
+  .share-toast {
+    text-align: center;
+  }
+}
+
+/* ==================== 3B. $9 KIT + $19 PRO VAULT DUO LAYOUT ==================== */
+.shop-duo {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 700px) {
+  .shop-duo {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    align-items: stretch;
+  }
+}
+
+.shop-duo .shop-card {
+  display: flex;
+  flex-direction: column;
+  padding: 22px 20px;
+}
+
+.shop-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+
+.shop-stack .shop-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.shop-stack .benefit-list {
+  margin-bottom: 18px;
+}
+
+.shop-stack .btn-shop {
+  margin-top: auto;
+  font-size: 0.92rem;
+  padding: 12px 16px;
+}
+
+.shop-duo .shop-title {
+  font-size: 1.3rem;
+}
+
+.shop-duo .shop-desc {
+  font-size: 0.87rem;
+}
+
+.shop-duo .benefit-list li {
+  font-size: 0.83rem;
+}
+
+.featured-card-pro {
+  border: 1px solid rgba(255, 184, 108, 0.45);
+  background: linear-gradient(155deg, rgba(28, 22, 44, 0.92), rgba(8, 17, 33, 0.9));
+  box-shadow:
+    0 24px 64px rgba(2, 8, 22, 0.68),
+    0 0 40px rgba(255, 159, 90, 0.16),
+    inset 0 1px 0 rgba(255, 224, 178, 0.18);
+}
+
+.ribbon-badge-pro {
+  background: rgba(255, 159, 90, 0.18);
+  border-color: rgba(255, 159, 90, 0.5);
+  color: #ffd09b;
+}
+
+.price-pill-pro {
+  background: rgba(255, 159, 90, 0.14);
+  border-color: rgba(255, 159, 90, 0.42);
+}
+
+.cover-chip-pro {
+  border-color: rgba(255, 184, 108, 0.45);
+  color: #ffe3c2;
+}
+
+.check-icon-pro {
+  background: rgba(255, 159, 90, 0.2);
+  color: #ffb86c;
+}
+
+.btn-shop-pro {
+  background: linear-gradient(135deg, #ffd089 0%, #ff9f5a 52%, #4df3ff 100%);
+  color: #0b111d;
+  box-shadow: 0 14px 34px rgba(255, 159, 90, 0.34);
+}
+
+.btn-shop-pro:hover {
+  box-shadow: 0 18px 42px rgba(255, 184, 108, 0.48);
+}

@@ -61,7 +61,21 @@
       "audio.on": "Sound: On",
       "audio.volume": "Volume",
 
-      "shop.ribbon": "★ MOST POPULAR · INSTANT DOWNLOAD",
+      "timer.label": "Sleep Timer",
+      "timer.5m": "5 min",
+      "timer.10m": "10 min",
+      "timer.15m": "15 min",
+      "timer.30m": "30 min",
+      "timer.doneTitle": "REST",
+      "timer.doneSub": "Timer complete · Sleep softly",
+
+      "share.label": "Feel calmer? Share with someone tonight:",
+      "share.copy": "Copy Link",
+      "share.copied": "Copied!",
+      "share.toast": "Link copied — share the calm",
+      "share.text": "This free 432Hz breathwork & sleep sanctuary calmed my mind in 2 minutes. Try it tonight:",
+
+      "shop.ribbon": "★ STARTER · INSTANT DOWNLOAD",
       "shop.coverChip": "100% Ad-Free · Offline ZIP",
       "shop.eyebrow": "LUMI & KAI SANCTUARY VAULT",
       "shop.title": "The 7-Day Cyber-Zen Reset Kit",
@@ -76,6 +90,22 @@
       "shop.cta": "Download the 7-Day Reset Kit — {price}",
       "shop.trust":
         "⚡ Instant digital delivery via Gumroad · Works on iPhone, Android, Mac & PC",
+
+      "shop.proRibbon": "◆ PRO EDITION · 30-DAY VAULT",
+      "shop.proCoverChip": "Best Value · Complete Offline Pack",
+      "shop.proEyebrow": "ALL-NIGHT DEEP SLEEP UPGRADE",
+      "shop.proTitle": "Deep Sleep Vault PRO",
+      "shop.proDesc":
+        "Everything for 30 nights of restorative sleep without screens or ads — extended 1-hour 432 Hz rain, voice talkdowns & our full sleep journal.",
+      "shop.proB1":
+        "<strong>1-Hour 432Hz + 4× Voice-Guided 320k MP3s</strong> (zero ads, offline-ready)",
+      "shop.proB2":
+        "<strong>10-Page Printable 30-Day Sleep Journal</strong> (Evening wind-down + tracking)",
+      "shop.proB3":
+        "<strong>4 Exclusive 4K Winter & Night Train Scenes</strong> (Desktop + Mobile)",
+      "shop.proCta": "Unlock Deep Sleep Vault PRO — {price}",
+      "shop.proTrust":
+        "⚡ Instant offline access · One-time payment · Works on every device",
 
       "youtube.eyebrow": "WATCH FREE ON YOUTUBE",
       "youtube.title": "Guided Cyber-Zen Sessions",
@@ -106,6 +136,10 @@
       "modal.gumroad.title": "Full Offline Vault Launching Soon",
       "modal.gumroad.body":
         "Our ad-free $9 7-Day Reset Kit ZIP is opening shortly. Tonight, download the Free 3 AM Emergency Reset PDF above and rest with our 8-Hour Dark Screen Sleep Rain on YouTube.",
+      "modal.proGumroad.eyebrow": "DEEP SLEEP VAULT PRO",
+      "modal.proGumroad.title": "PRO Edition Launching Soon",
+      "modal.proGumroad.body":
+        "Our complete 30-day offline Deep Sleep Vault PRO ($19) is opening shortly. Tonight, download the Free 3 AM Emergency Reset PDF above and drift off with our 8-Hour Dark Screen Sleep Rain on YouTube.",
       "modal.spotify.eyebrow": "SPOTIFY SANCTUARY",
       "modal.spotify.title": "Screen-Off Audio Launching Soon",
       "modal.spotify.body":
@@ -177,7 +211,21 @@
       "audio.on": "Klang: An",
       "audio.volume": "Lautstärke",
 
-      "shop.ribbon": "★ BELIEBTESTES PAKET · SOFORT-DOWNLOAD",
+      "timer.label": "Sleep-Timer",
+      "timer.5m": "5 Min",
+      "timer.10m": "10 Min",
+      "timer.15m": "15 Min",
+      "timer.30m": "30 Min",
+      "timer.doneTitle": "RUHE",
+      "timer.doneSub": "Timer beendet · Schlaf sanft",
+
+      "share.label": "Fühlst du dich ruhiger? Teile es heute Nacht:",
+      "share.copy": "Link kopieren",
+      "share.copied": "Kopiert!",
+      "share.toast": "Link kopiert — teile die Ruhe",
+      "share.text": "Dieser kostenlose 432Hz Atem- & Schlaf-Ruheort hat meinen Kopf in 2 Minuten beruhigt. Probier's heute Nacht:",
+
+      "shop.ribbon": "★ STARTER · SOFORT-DOWNLOAD",
       "shop.coverChip": "100 % Werbefrei · Offline-ZIP",
       "shop.eyebrow": "LUMI & KAI SANCTUARY VAULT",
       "shop.title": "Das 7-Tage Cyber-Zen Reset-Kit",
@@ -192,6 +240,22 @@
       "shop.cta": "7-Tage Reset-Kit sichern — {price}",
       "shop.trust":
         "⚡ Sofortiger Download über Gumroad · Für iPhone, Android, Mac & PC",
+
+      "shop.proRibbon": "◆ PRO-EDITION · 30-TAGE-VAULT",
+      "shop.proCoverChip": "Bester Wert · Komplettes Offline-Paket",
+      "shop.proEyebrow": "GANZNACHT-TIEFSCHLAF UPGRADE",
+      "shop.proTitle": "Deep Sleep Vault PRO",
+      "shop.proDesc":
+        "Alles für 30 Nächte erholsamen Schlaf ohne Bildschirm oder Werbung — 1 Std. 432 Hz Regen, Einschlaf-Stimmen & das komplette Schlaf-Journal.",
+      "shop.proB1":
+        "<strong>1 Std. 432Hz + 4× geführte 320k MP3s</strong> (werbefrei, offline nutzbar)",
+      "shop.proB2":
+        "<strong>10-seitiges 30-Tage Schlaf-Journal (PDF)</strong> (Abendroutine + Tracker)",
+      "shop.proB3":
+        "<strong>4 exklusive 4K Winter- & Nachtzug-Szenen</strong> (Desktop + Handy)",
+      "shop.proCta": "Deep Sleep Vault PRO sichern — {price}",
+      "shop.proTrust":
+        "⚡ Sofortiger Offline-Zugang · Einmalzahlung · Für jedes Gerät",
 
       "youtube.eyebrow": "KOSTENLOS AUF YOUTUBE",
       "youtube.title": "Geführte Cyber-Zen Sessions",
@@ -222,6 +286,10 @@
       "modal.gumroad.title": "Offline-Vault öffnet in Kürze",
       "modal.gumroad.body":
         "Das werbefreie 7-Tage Reset-Kit öffnet in Kürze. Hol dir für heute Nacht oben das kostenlose 3-Uhr-Notfall-PDF und hör unseren 8-Std.-Tiefschlaf-Regen auf YouTube.",
+      "modal.proGumroad.eyebrow": "DEEP SLEEP VAULT PRO",
+      "modal.proGumroad.title": "PRO-Edition öffnet in Kürze",
+      "modal.proGumroad.body":
+        "Der komplette werbefreie 30-Tage Deep Sleep Vault PRO (19 $) öffnet in Kürze. Hol dir für heute Nacht oben das kostenlose 3-Uhr-Notfall-PDF und hör unseren 8-Std.-Tiefschlaf-Regen auf YouTube.",
       "modal.spotify.eyebrow": "SPOTIFY RUHEORT",
       "modal.spotify.title": "Spotify-Show startet in Kürze",
       "modal.spotify.body":
@@ -477,16 +545,17 @@
       this.nodes.masterGain.gain.linearRampToValueAtTime(Math.max(0.001, this.volume * 0.72), now + 0.85);
     }
 
-    stop() {
+    stop(fadeSec) {
       if (!this.ctx || !this.nodes.masterGain) {
         this.isPlaying = false;
         return;
       }
       this.isPlaying = false;
+      const duration = typeof fadeSec === "number" && fadeSec > 0 ? fadeSec : 0.55;
       const now = this.ctx.currentTime;
       this.nodes.masterGain.gain.cancelScheduledValues(now);
       this.nodes.masterGain.gain.setValueAtTime(Math.max(0.0001, this.nodes.masterGain.gain.value), now);
-      this.nodes.masterGain.gain.linearRampToValueAtTime(0.0001, now + 0.55);
+      this.nodes.masterGain.gain.linearRampToValueAtTime(0.0001, now + duration);
     }
 
     // Gentle singing-bowl cue on every breath phase transition
@@ -531,7 +600,11 @@
     cycles: 0,
     rafId: null,
     lastFrameTs: 0,
-    manualFreqOverride: false
+    manualFreqOverride: false,
+    sleepTimerDurationSec: 0,
+    sleepTimerRemainingSec: 0,
+    sleepTimerCompleted: false,
+    shareToastTimer: null
   };
 
   const audio = new SanctuaryAudio();
@@ -570,9 +643,22 @@
     freqBtns: document.querySelectorAll(".freq-btn"),
     audioVolume: document.getElementById("audioVolume"),
 
+    timerBtns: document.querySelectorAll(".timer-btn"),
+    sleepTimerCountdown: document.getElementById("sleepTimerCountdown"),
+
+    shareWhatsappBtn: document.getElementById("shareWhatsappBtn"),
+    shareXBtn: document.getElementById("shareXBtn"),
+    shareCopyBtn: document.getElementById("shareCopyBtn"),
+    shareCopyLabel: document.getElementById("shareCopyLabel"),
+    shareToast: document.getElementById("shareToast"),
+
     shopPrice: document.getElementById("shopPrice"),
     shopComparePrice: document.getElementById("shopComparePrice"),
     gumroadBuyBtn: document.getElementById("gumroadBuyBtn"),
+
+    proShopPrice: document.getElementById("proShopPrice"),
+    proShopComparePrice: document.getElementById("proShopComparePrice"),
+    proGumroadBuyBtn: document.getElementById("proGumroadBuyBtn"),
 
     spotifyShowBtn: document.getElementById("spotifyShowBtn"),
     applePodcastsBtn: document.getElementById("applePodcastsBtn"),
@@ -644,14 +730,22 @@
     const comparePrice = state.lang === "de"
       ? (CFG.shop && CFG.shop.comparePriceDe) || "19 $"
       : (CFG.shop && CFG.shop.comparePriceEn) || "$19";
+    const proPrice = state.lang === "de"
+      ? (CFG.shop && CFG.shop.proPriceDe) || "19 $"
+      : (CFG.shop && CFG.shop.proPriceEn) || "$19";
+    const proComparePrice = state.lang === "de"
+      ? (CFG.shop && CFG.shop.proComparePriceDe) || "39 $"
+      : (CFG.shop && CFG.shop.proComparePriceEn) || "$39";
 
     if (dom.shopPrice) dom.shopPrice.textContent = price;
     if (dom.shopComparePrice) dom.shopComparePrice.textContent = comparePrice;
+    if (dom.proShopPrice) dom.proShopPrice.textContent = proPrice;
+    if (dom.proShopComparePrice) dom.proShopComparePrice.textContent = proComparePrice;
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
-      const text = t(key, { price });
-      if (key.startsWith("shop.b")) {
+      const text = t(key, { price: key === "shop.proCta" ? proPrice : price });
+      if (key.startsWith("shop.b") || key.startsWith("shop.proB")) {
         el.innerHTML = text;
       } else {
         el.textContent = text;
@@ -660,6 +754,8 @@
 
     updateAudioToggleLabel();
     updatePacerButtons();
+    updateSleepTimerUI();
+    updateShareLinks();
     renderProtocolMeta();
     renderPhaseSteps();
     renderPacerIdleOrActiveText();
@@ -681,7 +777,7 @@
     if (dom.youtubeAllLink) dom.youtubeAllLink.href = ytUrl;
     if (dom.modalFallbackBtn) dom.modalFallbackBtn.href = ytUrl;
 
-    // Gumroad Shop Button
+    // Gumroad Shop Button ($9 Reset Kit)
     const gumroadUrl = CFG.shop && CFG.shop.gumroadUrl;
     if (dom.gumroadBuyBtn) {
       if (isValidUrl(gumroadUrl)) {
@@ -692,6 +788,21 @@
         dom.gumroadBuyBtn.addEventListener("click", (e) => {
           e.preventDefault();
           openLinkModal("gumroad");
+        });
+      }
+    }
+
+    // Gumroad PRO Upsell Button ($19 Deep Sleep Vault PRO)
+    const proGumroadUrl = CFG.shop && CFG.shop.proGumroadUrl;
+    if (dom.proGumroadBuyBtn) {
+      if (isValidUrl(proGumroadUrl)) {
+        dom.proGumroadBuyBtn.href = proGumroadUrl.trim();
+        dom.proGumroadBuyBtn.target = "_blank";
+        dom.proGumroadBuyBtn.rel = "noopener noreferrer";
+      } else {
+        dom.proGumroadBuyBtn.addEventListener("click", (e) => {
+          e.preventDefault();
+          openLinkModal("proGumroad");
         });
       }
     }
@@ -933,13 +1044,22 @@
       dom.playIcon.classList.add("is-hidden");
       dom.pauseIcon.classList.remove("is-hidden");
     } else {
-      dom.pacerToggleText.textContent = state.sessionElapsed > 0 ? t("pacer.resume") : t("pacer.start");
+      dom.pacerToggleText.textContent =
+        state.sessionElapsed > 0 && !state.sleepTimerCompleted
+          ? t("pacer.resume")
+          : t("pacer.start");
       dom.playIcon.classList.remove("is-hidden");
       dom.pauseIcon.classList.add("is-hidden");
     }
   }
 
   function renderPacerIdleOrActiveText() {
+    if (state.sleepTimerCompleted) {
+      dom.phaseLabel.textContent = t("timer.doneTitle");
+      dom.phaseCountdown.textContent = "00:00";
+      dom.phaseSub.textContent = t("timer.doneSub");
+      return;
+    }
     const proto = getActiveProtocol();
     if (!state.running && state.sessionElapsed === 0) {
       dom.phaseLabel.textContent = t("pacer.ready");
@@ -1037,11 +1157,32 @@
     renderPacerIdleOrActiveText();
     dom.sessionTimer.textContent = formatTimer(state.sessionElapsed);
 
+    // Session Sleep Timer countdown
+    if (state.sleepTimerDurationSec > 0) {
+      state.sleepTimerRemainingSec = Math.max(0, state.sleepTimerRemainingSec - dt);
+      updateSleepTimerUI();
+      if (state.sleepTimerRemainingSec <= 0) {
+        completeSleepTimer();
+        return;
+      }
+    }
+
     state.rafId = requestAnimationFrame(pacerTick);
   }
 
   function startPacer() {
     if (state.running) return;
+    if (state.sleepTimerCompleted) {
+      state.sleepTimerCompleted = false;
+      state.sleepTimerRemainingSec = state.sleepTimerDurationSec;
+      state.phaseIndex = 0;
+      state.phaseElapsed = 0;
+      state.sessionElapsed = 0;
+      state.cycles = 0;
+      dom.cycleCount.textContent = "0";
+      dom.sessionTimer.textContent = "00:00";
+      updateSleepTimerUI();
+    }
     state.running = true;
     state.lastFrameTs = 0;
     const proto = getActiveProtocol();
@@ -1068,6 +1209,8 @@
     state.phaseElapsed = 0;
     state.sessionElapsed = 0;
     state.cycles = 0;
+    state.sleepTimerCompleted = false;
+    state.sleepTimerRemainingSec = state.sleepTimerDurationSec;
     dom.cycleCount.textContent = "0";
     dom.sessionTimer.textContent = "00:00";
 
@@ -1079,8 +1222,115 @@
     renderPacerIdleOrActiveText();
     highlightActivePhaseStep();
     updatePacerButtons();
+    updateSleepTimerUI();
 
     if (keepRunning) startPacer();
+  }
+
+  /* --------------------------------------------------------------------------
+     7B. SESSION SLEEP TIMER & 1-CLICK SHARE BAR
+     -------------------------------------------------------------------------- */
+  const SHARE_URL = "https://patrikhantke2-blip.github.io/lumi-and-kai/";
+
+  function setSleepTimerMinutes(minutes) {
+    const mins = Number(minutes) || 0;
+    state.sleepTimerDurationSec = mins > 0 ? mins * 60 : 0;
+    state.sleepTimerRemainingSec = state.sleepTimerDurationSec;
+    state.sleepTimerCompleted = false;
+
+    dom.timerBtns.forEach((btn) => {
+      const active = Number(btn.dataset.sleepTimer) === mins;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-pressed", String(active));
+    });
+
+    updateSleepTimerUI();
+    if (!state.running) renderPacerIdleOrActiveText();
+  }
+
+  function updateSleepTimerUI() {
+    if (!dom.sleepTimerCountdown) return;
+    if (state.sleepTimerDurationSec <= 0) {
+      dom.sleepTimerCountdown.textContent = "∞";
+      dom.sleepTimerCountdown.classList.add("is-infinite");
+      dom.sleepTimerCountdown.classList.remove("is-active", "is-complete");
+      return;
+    }
+    dom.sleepTimerCountdown.textContent = formatTimer(Math.ceil(state.sleepTimerRemainingSec));
+    dom.sleepTimerCountdown.classList.remove("is-infinite");
+    dom.sleepTimerCountdown.classList.toggle("is-complete", state.sleepTimerCompleted);
+    dom.sleepTimerCountdown.classList.toggle("is-active", state.running && !state.sleepTimerCompleted);
+  }
+
+  function completeSleepTimer() {
+    state.sleepTimerRemainingSec = 0;
+    state.sleepTimerCompleted = true;
+    pausePacer();
+    audio.stop(2.2);
+    updateAudioToggleLabel();
+    updateSleepTimerUI();
+    highlightActivePhaseStep();
+    renderPacerIdleOrActiveText();
+    if (dom.pacerToggleText) {
+      dom.pacerToggleText.textContent = t("pacer.start");
+    }
+  }
+
+  function updateShareLinks() {
+    const text = t("share.text");
+    if (dom.shareWhatsappBtn) {
+      dom.shareWhatsappBtn.href =
+        "https://wa.me/?text=" + encodeURIComponent(text + " " + SHARE_URL);
+    }
+    if (dom.shareXBtn) {
+      dom.shareXBtn.href =
+        "https://x.com/intent/tweet?text=" +
+        encodeURIComponent(text) +
+        "&url=" +
+        encodeURIComponent(SHARE_URL);
+    }
+  }
+
+  function showShareToast() {
+    if (dom.shareCopyBtn) dom.shareCopyBtn.classList.add("is-copied");
+    if (dom.shareCopyLabel) dom.shareCopyLabel.textContent = t("share.copied");
+    if (dom.shareToast) {
+      dom.shareToast.textContent = t("share.toast");
+      dom.shareToast.classList.add("is-visible");
+    }
+    if (state.shareToastTimer) clearTimeout(state.shareToastTimer);
+    state.shareToastTimer = setTimeout(() => {
+      if (dom.shareCopyBtn) dom.shareCopyBtn.classList.remove("is-copied");
+      if (dom.shareCopyLabel) dom.shareCopyLabel.textContent = t("share.copy");
+      if (dom.shareToast) dom.shareToast.classList.remove("is-visible");
+      state.shareToastTimer = null;
+    }, 2800);
+  }
+
+  async function handleShareCopy() {
+    try {
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        await navigator.clipboard.writeText(SHARE_URL);
+        showShareToast();
+        return;
+      }
+    } catch (_) {
+      // fall through to textarea fallback
+    }
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = SHARE_URL;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      showShareToast();
+    } catch (_) {
+      // ignore
+    }
   }
 
   /* --------------------------------------------------------------------------
@@ -1225,6 +1475,16 @@
     dom.audioVolume.addEventListener("input", (e) => {
       audio.setVolume(Number(e.target.value) / 100);
     });
+
+    dom.timerBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        setSleepTimerMinutes(btn.dataset.sleepTimer);
+      });
+    });
+
+    if (dom.shareCopyBtn) {
+      dom.shareCopyBtn.addEventListener("click", handleShareCopy);
+    }
 
     if (dom.modalCloseBtn) dom.modalCloseBtn.addEventListener("click", closeLinkModal);
     if (dom.modalDismissBtn) dom.modalDismissBtn.addEventListener("click", closeLinkModal);

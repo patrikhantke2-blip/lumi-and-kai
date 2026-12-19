@@ -352,71 +352,198 @@
             />
           </label>
         </div>
+
+        <!-- Session Sleep Timer -->
+        <div class="sleep-timer-bar" role="group" aria-label="Session Sleep Timer">
+          <div class="sleep-timer-meta">
+            <svg class="sleep-timer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="sleep-timer-label" data-i18n="timer.label">Sleep Timer</span>
+            <span id="sleepTimerCountdown" class="sleep-timer-countdown mono is-infinite" aria-live="off">∞</span>
+          </div>
+
+          <div class="sleep-timer-options">
+            <button type="button" class="timer-btn" data-sleep-timer="5" aria-pressed="false" data-i18n="timer.5m">5 min</button>
+            <button type="button" class="timer-btn" data-sleep-timer="10" aria-pressed="false" data-i18n="timer.10m">10 min</button>
+            <button type="button" class="timer-btn" data-sleep-timer="15" aria-pressed="false" data-i18n="timer.15m">15 min</button>
+            <button type="button" class="timer-btn" data-sleep-timer="30" aria-pressed="false" data-i18n="timer.30m">30 min</button>
+            <button type="button" class="timer-btn is-active" data-sleep-timer="0" aria-pressed="true" aria-label="No time limit">∞</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1-Click Organic Share Bar -->
+      <div class="share-bar" aria-label="Share this sanctuary">
+        <span class="share-label" data-i18n="share.label">Feel calmer? Share with someone tonight:</span>
+        <div class="share-actions">
+          <a
+            id="shareWhatsappBtn"
+            href="https://wa.me/?text=https%3A%2F%2Fpatrikhantke2-blip.github.io%2Flumi-and-kai%2F"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="share-btn share-btn-wa"
+          >
+            <svg class="share-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+            </svg>
+            <span>WhatsApp</span>
+          </a>
+
+          <a
+            id="shareXBtn"
+            href="https://x.com/intent/tweet?url=https%3A%2F%2Fpatrikhantke2-blip.github.io%2Flumi-and-kai%2F"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="share-btn share-btn-x"
+          >
+            <svg class="share-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+            <span>X</span>
+          </a>
+
+          <button type="button" id="shareCopyBtn" class="share-btn share-btn-copy">
+            <svg class="share-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <span id="shareCopyLabel" data-i18n="share.copy">Copy Link</span>
+          </button>
+        </div>
+        <span id="shareToast" class="share-toast" role="status" aria-live="polite"></span>
       </div>
     </section>
 
-    <!-- ==================== 3. FEATURED GUMROAD SHOP CARD ($9 RESET KIT) ==================== -->
-    <section id="reset-kit" class="shop-card glass-card featured-card" aria-labelledby="shopHeading">
-      <div class="featured-ribbon">
-        <span class="ribbon-badge" data-i18n="shop.ribbon">★ MOST POPULAR · INSTANT DOWNLOAD</span>
-        <span class="price-pill">
-          <s id="shopComparePrice">$19</s>
-          <strong id="shopPrice">$9</strong>
-        </span>
-      </div>
-
-      <div class="shop-grid">
-        <div class="shop-media">
-          <img
-            src="./img/gumroad_reset_kit_cover.jpg"
-            alt="Lumi & Kai 7-Day Cyber-Zen Nervous System Reset Kit Cover"
-            class="shop-cover"
-            loading="lazy"
-          />
-          <span class="cover-chip" data-i18n="shop.coverChip">100% Ad-Free · Offline ZIP</span>
+    <!-- ==================== 3. SANCTUARY DIGITAL VAULT ($9 KIT + $19 PRO UPSELL) ==================== -->
+    <section id="reset-kit" class="shop-duo" aria-label="Lumi & Kai Digital Reset Vaults">
+      <!-- Tier 1: $9 7-Day Reset Kit -->
+      <article class="shop-card glass-card featured-card" aria-labelledby="shopHeading">
+        <div class="featured-ribbon">
+          <span class="ribbon-badge" data-i18n="shop.ribbon">★ STARTER · INSTANT DOWNLOAD</span>
+          <span class="price-pill">
+            <s id="shopComparePrice">$19</s>
+            <strong id="shopPrice">$9</strong>
+          </span>
         </div>
 
-        <div class="shop-content">
-          <span class="eyebrow eyebrow-emerald" data-i18n="shop.eyebrow">LUMI &amp; KAI SANCTUARY VAULT</span>
-          <h2 id="shopHeading" class="shop-title" data-i18n="shop.title">
-            The 7-Day Cyber-Zen Reset Kit
-          </h2>
-          <p class="shop-desc" data-i18n="shop.desc">
-            Take Lumi &amp; Kai completely offline — zero mid-roll ads waking you up. Built for deep sleep, flights, ADHD focus blocks &amp; instant anxiety relief.
-          </p>
+        <div class="shop-stack">
+          <div class="shop-media">
+            <img
+              src="./img/gumroad_reset_kit_cover.jpg"
+              alt="Lumi & Kai 7-Day Cyber-Zen Nervous System Reset Kit Cover"
+              class="shop-cover"
+              loading="lazy"
+            />
+            <span class="cover-chip" data-i18n="shop.coverChip">100% Ad-Free · Offline ZIP</span>
+          </div>
 
-          <ul class="benefit-list">
-            <li>
-              <span class="check-icon" aria-hidden="true">✓</span>
-              <span data-i18n="shop.b1"><strong>4 Studio-Mastered 320kbps MP3s</strong> (4-7-8 Sleep, Box Focus, Sigh &amp; Sunrise)</span>
-            </li>
-            <li>
-              <span class="check-icon" aria-hidden="true">✓</span>
-              <span data-i18n="shop.b2"><strong>6-Page Printable PDF Workbook</strong> (Vagus Nerve Guide + 7-Day Habit Tracker)</span>
-            </li>
-            <li>
-              <span class="check-icon" aria-hidden="true">✓</span>
-              <span data-i18n="shop.b3"><strong>4 Ultra-HD 4K Wallpapers</strong> (Desktop 3840×2160 + Mobile Lockscreens)</span>
-            </li>
-          </ul>
+          <div class="shop-content">
+            <span class="eyebrow eyebrow-emerald" data-i18n="shop.eyebrow">LUMI &amp; KAI SANCTUARY VAULT</span>
+            <h2 id="shopHeading" class="shop-title" data-i18n="shop.title">
+              The 7-Day Cyber-Zen Reset Kit
+            </h2>
+            <p class="shop-desc" data-i18n="shop.desc">
+              Take Lumi &amp; Kai completely offline — zero mid-roll ads waking you up. Built for deep sleep, flights, ADHD focus blocks &amp; instant anxiety relief.
+            </p>
 
-          <a
-            id="gumroadBuyBtn"
-            href="#reset-kit"
-            class="btn btn-shop btn-glow"
-            data-funnel-link="gumroad"
-          >
-            <span data-i18n="shop.cta">Download the 7-Day Reset Kit — $9</span>
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
+            <ul class="benefit-list">
+              <li>
+                <span class="check-icon" aria-hidden="true">✓</span>
+                <span data-i18n="shop.b1"><strong>4 Studio-Mastered 320kbps MP3s</strong> (4-7-8 Sleep, Box Focus, Sigh &amp; Sunrise)</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">✓</span>
+                <span data-i18n="shop.b2"><strong>6-Page Printable PDF Workbook</strong> (Vagus Nerve Guide + 7-Day Habit Tracker)</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">✓</span>
+                <span data-i18n="shop.b3"><strong>4 Ultra-HD 4K Wallpapers</strong> (Desktop 3840×2160 + Mobile Lockscreens)</span>
+              </li>
+            </ul>
 
-          <p class="trust-note" data-i18n="shop.trust">
-            ⚡ Instant digital delivery via Gumroad · Works on iPhone, Android, Mac &amp; PC
-          </p>
+            <a
+              id="gumroadBuyBtn"
+              href="#reset-kit"
+              class="btn btn-shop btn-glow"
+              data-funnel-link="gumroad"
+            >
+              <span data-i18n="shop.cta">Download the 7-Day Reset Kit — $9</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+
+            <p class="trust-note" data-i18n="shop.trust">
+              ⚡ Instant digital delivery via Gumroad · Works on iPhone, Android, Mac &amp; PC
+            </p>
+          </div>
         </div>
-      </div>
+      </article>
+
+      <!-- Tier 2: $19 Deep Sleep Vault PRO Upsell -->
+      <article id="pro-vault" class="shop-card glass-card featured-card featured-card-pro" aria-labelledby="proShopHeading">
+        <div class="featured-ribbon">
+          <span class="ribbon-badge ribbon-badge-pro" data-i18n="shop.proRibbon">◆ PRO EDITION · 30-DAY VAULT</span>
+          <span class="price-pill price-pill-pro">
+            <s id="proShopComparePrice">$39</s>
+            <strong id="proShopPrice">$19</strong>
+          </span>
+        </div>
+
+        <div class="shop-stack">
+          <div class="shop-media">
+            <img
+              src="./img/gumroad_pro_vault_cover.jpg"
+              alt="Lumi & Kai Deep Sleep Vault PRO — 30-Day Offline Sleep Bundle Cover"
+              class="shop-cover"
+              loading="lazy"
+            />
+            <span class="cover-chip cover-chip-pro" data-i18n="shop.proCoverChip">Best Value · Complete Offline Pack</span>
+          </div>
+
+          <div class="shop-content">
+            <span class="eyebrow eyebrow-amber" data-i18n="shop.proEyebrow">ALL-NIGHT DEEP SLEEP UPGRADE</span>
+            <h2 id="proShopHeading" class="shop-title" data-i18n="shop.proTitle">
+              Deep Sleep Vault PRO
+            </h2>
+            <p class="shop-desc" data-i18n="shop.proDesc">
+              Everything for 30 nights of restorative sleep without screens or ads — extended 1-hour 432 Hz rain, voice talkdowns &amp; our full sleep journal.
+            </p>
+
+            <ul class="benefit-list">
+              <li>
+                <span class="check-icon check-icon-pro" aria-hidden="true">✓</span>
+                <span data-i18n="shop.proB1"><strong>1-Hour 432Hz + 4× Voice-Guided 320k MP3s</strong> (zero ads, offline-ready)</span>
+              </li>
+              <li>
+                <span class="check-icon check-icon-pro" aria-hidden="true">✓</span>
+                <span data-i18n="shop.proB2"><strong>10-Page Printable 30-Day Sleep Journal</strong> (Evening wind-down + tracking)</span>
+              </li>
+              <li>
+                <span class="check-icon check-icon-pro" aria-hidden="true">✓</span>
+                <span data-i18n="shop.proB3"><strong>4 Exclusive 4K Winter &amp; Night Train Scenes</strong> (Desktop + Mobile)</span>
+              </li>
+            </ul>
+
+            <a
+              id="proGumroadBuyBtn"
+              href="#pro-vault"
+              class="btn btn-shop btn-shop-pro btn-glow"
+              data-funnel-link="pro-gumroad"
+            >
+              <span data-i18n="shop.proCta">Unlock Deep Sleep Vault PRO — $19</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+
+            <p class="trust-note" data-i18n="shop.proTrust">
+              ⚡ Instant offline access · One-time payment · Works on every device
+            </p>
+          </div>
+        </div>
+      </article>
     </section>
 
     <!-- ==================== 3B. 60-SECOND STUDIO AUDIO PREVIEW ==================== -->

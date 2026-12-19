@@ -73,7 +73,13 @@ window.LUMI_KAI_CONFIG = {
     priceEn: "$9",
     priceDe: "9 $",
     comparePriceEn: "$19",
-    comparePriceDe: "19 $"
+    comparePriceDe: "19 $",
+    // PRO Upsell — Deep Sleep Vault PRO
+    proGumroadUrl: "",
+    proPriceEn: "$19",
+    proPriceDe: "19 $",
+    proComparePriceEn: "$39",
+    proComparePriceDe: "39 $"
   },
 
   // 3. SPOTIFY & PODCAST SANCTUARY
