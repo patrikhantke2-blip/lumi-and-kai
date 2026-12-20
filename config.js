@@ -34,6 +34,16 @@ window.LUMI_KAI_CONFIG = {
         descDe: "Die ganze Nacht durchschlafen: dunkler Bildschirm, 432 Hz Klangteppich & 6 Hz Theta-Regen."
       },
       {
+        id: "X4tmoCsyud4",
+        protocol: "sleep",
+        tagEn: "1 HOUR · MIDNIGHT TRAIN",
+        tagDe: "1 STD · NACHTZUG-REGEN",
+        titleEn: "1-Hour Midnight Train Rain Sleep Talkdown",
+        titleDe: "1 Std. Nachtzug-Regen Einschlaf-Talkdown",
+        descEn: "Soft male voice intro fading dark into 59 minutes of 432 Hz midnight train rain.",
+        descDe: "Sanfter Stimmen-Einstieg, dann 59 Min. abgedunkelter 432 Hz Nachtzug-Regen."
+      },
+      {
         id: "R4iT5CRCocM",
         protocol: "sleep",
         tagEn: "30 MIN · VOICE TALKDOWN",
@@ -66,16 +76,15 @@ window.LUMI_KAI_CONFIG = {
     ]
   },
 
-  // 2. DIGITAL PRODUCT SHOP (Gumroad / Ko-fi / LemonSqueezy)
+  // 2. DIGITAL PRODUCT SHOP (Gumroad — LIVE 1-Click Checkouts!)
   shop: {
-    // Beispiel / Example: "https://lumiandkai.gumroad.com/l/7day-reset"
-    gumroadUrl: "",
+    gumroadUrl: "https://hantke8.gumroad.com/l/eychvup",
     priceEn: "$9",
     priceDe: "9 $",
     comparePriceEn: "$19",
     comparePriceDe: "19 $",
     // PRO Upsell — Deep Sleep Vault PRO
-    proGumroadUrl: "",
+    proGumroadUrl: "https://hantke8.gumroad.com/l/btjuxt",
     proPriceEn: "$19",
     proPriceDe: "19 $",
     proComparePriceEn: "$39",
