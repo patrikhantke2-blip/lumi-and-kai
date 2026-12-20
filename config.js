@@ -91,10 +91,9 @@ window.LUMI_KAI_CONFIG = {
     proComparePriceDe: "39 $"
   },
 
-  // 3. SPOTIFY & PODCAST SANCTUARY
+  // 3. SPOTIFY & PODCAST SANCTUARY (LIVE!)
   spotify: {
-    // Beispiel / Example: "https://open.spotify.com/show/YOUR_SHOW_ID"
-    showUrl: "",
+    showUrl: "https://open.spotify.com/show/6BuzyJ4j4453t0oDWTnjGK",
     // Optional: Apple Podcasts Link
     applePodcastsUrl: ""
   },
