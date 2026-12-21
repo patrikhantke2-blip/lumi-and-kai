@@ -22,6 +22,13 @@
       "hero.pill1": "🌙 4-7-8 Deep Sleep",
       "hero.pill2": "⚡ ADHD Box Focus",
       "hero.pill3": "🎧 432 Hz / 528 Hz Synth",
+      "hero.quickSleep": "🌙 3 AM Racing Thoughts →",
+      "hero.quickAdhd": "⚡ 100 Mental Tabs →",
+      "hero.quickAnxiety": "💜 Heart Racing / Panic →",
+      "proof.sanctuaries": "Breathwork Sanctuaries",
+      "proof.resets": "Guided Resets",
+      "proof.spotify": "Screen-Off Spotify",
+      "proof.vault": "Ad-Free Offline Vault",
 
       "pacer.eyebrow": "LIVE INTERACTIVE SANCTUARY",
       "pacer.title": "Breathe With Lumi Now",
@@ -172,6 +179,13 @@
       "hero.pill1": "🌙 4-7-8 Tiefschlaf",
       "hero.pill2": "⚡ ADHS Box-Fokus",
       "hero.pill3": "🎧 432 Hz / 528 Hz Synth",
+      "hero.quickSleep": "🌙 3 Uhr Gedankenkreisen →",
+      "hero.quickAdhd": "⚡ 100 Tabs im Kopf →",
+      "hero.quickAnxiety": "💜 Herzrasen / Unruhe →",
+      "proof.sanctuaries": "Atem-Sanctuaries",
+      "proof.resets": "Geführte Resets",
+      "proof.spotify": "Spotify mit Display aus",
+      "proof.vault": "Werbefreier Offline-Vault",
 
       "pacer.eyebrow": "INTERAKTIVER LIVE-ATEMTRAINER",
       "pacer.title": "Atme jetzt mit Lumi",
@@ -1512,6 +1526,20 @@
         startPacer();
       });
     }
+
+    document.querySelectorAll("[data-quick-mood]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const moodId = btn.dataset.quickMood;
+        const rec = CHECKIN_RECOMMENDATIONS[moodId];
+        if (!rec) return;
+        selectCheckinMood(moodId);
+        selectProtocol(rec.protocol);
+        const pacerEl = document.getElementById("pacer");
+        if (pacerEl && typeof pacerEl.scrollIntoView === "function") {
+          pacerEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
   }
 
   const CHECKIN_RECOMMENDATIONS = {

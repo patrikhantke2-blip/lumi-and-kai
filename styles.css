@@ -1810,3 +1810,63 @@ html[data-theme="sunrise"] .backdrop-sunrise {
 .btn-shop-pro:hover {
   box-shadow: 0 18px 42px rgba(255, 184, 108, 0.48);
 }
+
+/* ==================== 1C. v4.1 INSTANT CALM FINDER + PROOF STRIP ==================== */
+.hero-quick-calm {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.quick-calm-btn {
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(var(--accent-rgb), 0.34);
+  background: rgba(10, 20, 38, 0.72);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: transform var(--transition-smooth), border-color var(--transition-smooth), background var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.quick-calm-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  background: rgba(var(--accent-rgb), 0.14);
+  box-shadow: 0 8px 22px rgba(var(--accent-rgb), 0.22);
+}
+
+.proof-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 14px;
+  padding: 12px 18px;
+  margin-top: -8px;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.proof-item strong {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.proof-sep {
+  color: var(--text-muted);
+  opacity: 0.65;
+}
+
+@media (max-width: 560px) {
+  .proof-sep {
+    display: none;
+  }
+  .proof-strip {
+    gap: 8px 14px;
+    font-size: 0.78rem;
+  }
+}

@@ -64,6 +64,16 @@ window.LUMI_KAI_CONFIG = {
         descDe: "432 Hz Klangteppich + 6 Hz Theta-Regen für schnelles Abschalten & tiefen Schlaf."
       },
       {
+        id: "pEGcFl47clI",
+        protocol: "box",
+        tagEn: "15 MIN · NEW YEAR 2027",
+        tagDe: "15 MIN · NEUJAHR 2027",
+        titleEn: "15 Min New Year 2027 Deep Focus Box Breathing",
+        titleDe: "15 Min. Neujahr 2027 Deep-Fokus Box-Atmung",
+        descEn: "4-4-4-4 visual box pacer with 528 Hz + 10 Hz Alpha rain for deep focus and a calm 2027 reset.",
+        descDe: "4-4-4-4 visueller Box-Atemtrainer mit 528 Hz + 10 Hz Alpha-Regen für klaren Fokus in 2027."
+      },
+      {
         id: "jQSuJezaLy0",
         protocol: "box",
         tagEn: "4-4-4-4 · 528 Hz",
